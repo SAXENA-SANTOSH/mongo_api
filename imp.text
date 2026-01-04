@@ -1,0 +1,8 @@
+python -m venv mongo_env 
+
+# from the project root
+source ./mongo_env/bin/activate
+# or the shorthand
+. ./mongo_env/bin/activate
+
+pip install -r requirements.txt
